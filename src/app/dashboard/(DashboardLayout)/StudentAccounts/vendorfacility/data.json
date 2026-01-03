@@ -1,0 +1,3677 @@
+[
+    {
+        "Name": "Bank of Baroda",
+        "MainLocation": "Block-15",
+        "SubLocation": "Block-15-BOB ATM",
+        "Category": "ATM",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Bank of Baroda",
+        "MainLocation": "Block-32",
+        "SubLocation": "Block-32- L1-ATM1",
+        "Category": "ATM",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Kotak Mahindra Bank Limited",
+        "MainLocation": "Block-15",
+        "SubLocation": "Block-15-KMB- ATM",
+        "Category": "ATM",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "OBC",
+        "MainLocation": "Block-32",
+        "SubLocation": "Block-32-L1-ATM4",
+        "Category": "ATM",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Punjab National Bank",
+        "MainLocation": "Block-45-BH-1",
+        "SubLocation": "Block-45-BH-1-L1-ATM",
+        "Category": "ATM",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "State Bank of India",
+        "MainLocation": "Block-15",
+        "SubLocation": "Block-15- SBI ATM1-1",
+        "Category": "ATM",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "State Bank of India",
+        "MainLocation": "Block-15",
+        "SubLocation": "Block-15- SBI ATM1-2",
+        "Category": "ATM",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "SBI ATM",
+        "MainLocation": "Block-2",
+        "SubLocation": "Block-2-ATM 3.1",
+        "Category": "ATM",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "SBI ATM",
+        "MainLocation": "Block-53-BH-5",
+        "SubLocation": "Block-53-BH-5-L1-RL.1",
+        "Category": "ATM",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "SBI ATM",
+        "MainLocation": "Block-54-BH-6",
+        "SubLocation": "Block-54-BH-6-LI-RL-ATM.1",
+        "Category": "ATM",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "lovely autos",
+        "MainLocation": "Jalandhar",
+        "SubLocation": "Jalandhar-1",
+        "Category": "Automobiles",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Lovely Bake Studio",
+        "MainLocation": "Block-41",
+        "SubLocation": "Block-41-L1-Bake Studio-1",
+        "Category": "Bakery",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "HDFC E-Lobby",
+        "MainLocation": "Block-15",
+        "SubLocation": "Block-15- Shop No 206",
+        "Category": "Bank",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "ICICI Bank Limited",
+        "MainLocation": "Block-15",
+        "SubLocation": "Block-15- Shop No 204 & 205",
+        "Category": "Bank",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "OBC",
+        "MainLocation": "Block-2",
+        "SubLocation": "Block-2-L1-Bank",
+        "Category": "Bank",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "OBC E Lobby",
+        "MainLocation": "Block-2",
+        "SubLocation": "Block-2-eLobby",
+        "Category": "Bank",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "State Bank of India",
+        "MainLocation": "Block-15",
+        "SubLocation": "Block-15- Shop No 208",
+        "Category": "Bank",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "State Bank of India",
+        "MainLocation": "Block-15",
+        "SubLocation": "Block-15- Shop No 209",
+        "Category": "Bank",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Shettysons",
+        "MainLocation": "Block-53-BH-5",
+        "SubLocation": "Block-53-BH-5-Mess",
+        "Category": "Bank",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Juice World",
+        "MainLocation": "Block-45-Market",
+        "SubLocation": "Block-45-Market-K26\r\n",
+        "Category": "Beverages",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Juice World",
+        "MainLocation": "Block-8",
+        "SubLocation": "Block-8-Outside-Kiosk",
+        "Category": "Beverages",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Nand Juice Corner",
+        "MainLocation": "Block-2-Market",
+        "SubLocation": "Block-2-Market-K5-1",
+        "Category": "Beverages",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Green &amp;amp;amp;amp;amp;amp;amp; Proteins",
+        "MainLocation": "Block-2-Market",
+        "SubLocation": "Block-2-Market-K40",
+        "Category": "Beverages",
+        "ItemsOrFacilities": "Fresh Juices, Shakes/Icecream Shakes, Lassi, Mojitos, Fruit & Vegetable Salad, Lime Soda/ Lemon Water, Stick Kulfi, Pan Cakes, Icecream Cones, Ice cream Cups, Vegetable Juice, Icecream Scoops, Nirogen Sundae, Waffles"
+    },
+    {
+        "Name": "The Juicy Cafe",
+        "MainLocation": "Block-45-Market",
+        "SubLocation": "Block-45-Market-K2",
+        "Category": "Beverages",
+        "ItemsOrFacilities": " Juice , Shake, Fruit Salad , Anar Juice, Lime Soda"
+    },
+    {
+        "Name": "Flavours Juice &amp; Snacks Bar ",
+        "MainLocation": "Block-34-Market",
+        "SubLocation": "Block-34-Market-K1",
+        "Category": "Beverages",
+        "ItemsOrFacilities": "Milk shakes , Fresh Juices, Fresh Fruits, Fresh Lassi, Sweet Potato"
+    },
+    {
+        "Name": "CUPLATE",
+        "MainLocation": "Block-2-Market",
+        "SubLocation": "Block-2-Market-K41",
+        "Category": "Beverages",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Fruit Shoot",
+        "MainLocation": "Block-41-Market",
+        "SubLocation": "Block-41-Market-K2",
+        "Category": "Beverages",
+        "ItemsOrFacilities": "Fresh Juices, Shakes, Lassi, Mojitos, Fruit & Vegetable Salad, Lime Soda/ Lemon Water"
+    },
+    {
+        "Name": "Ahuja Shakes &amp;amp; Refreshments",
+        "MainLocation": "Block-15",
+        "SubLocation": "Block-15- Shop No 607-1",
+        "Category": "Beverages",
+        "ItemsOrFacilities": "Juices, Mocktails, Shakes, Hot coffee, Tea, Soft drink, Fruit Salad, Maggi, sandwich , cold sandwiches, Samosaa, Patty"
+    },
+    {
+        "Name": "Study Solution",
+        "MainLocation": "Block-15",
+        "SubLocation": "Block-15- Shop No 310",
+        "Category": "Book Shop",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Gaurav Book Shop",
+        "MainLocation": "Block-15",
+        "SubLocation": "Block-15- Shop No 308 & 309",
+        "Category": "Book Shop",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Bajaj Caterers",
+        "MainLocation": "Block-23-GH-5",
+        "SubLocation": "Block-23-GH-5A-L1",
+        "Category": "Cafeteria",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "NeelKanth",
+        "MainLocation": "Block-48-BH-2",
+        "SubLocation": "Block-48-BH-2-L1-Canteen",
+        "Category": "Cafeteria",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Cafe 24x7",
+        "MainLocation": "Block-8",
+        "SubLocation": "Block-8-L2-Cafe",
+        "Category": "Cafeteria",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Chai Bar",
+        "MainLocation": "Block-32",
+        "SubLocation": "Block-32-L1-Cafe",
+        "Category": "Cafeteria",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Jai Surya Dev Mess",
+        "MainLocation": "Block-49-BH-3",
+        "SubLocation": "Block-49-BH-3-Canteen",
+        "Category": "Cafeteria",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "cafe 7x11",
+        "MainLocation": "Block-3",
+        "SubLocation": "Block-3-L2-Cafe",
+        "Category": "Cafeteria",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Indian Cafe",
+        "MainLocation": "Block-9-GH-1",
+        "SubLocation": "Block-9-GH-1-Cafe",
+        "Category": "Cafeteria",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Shiv Shankar Caters",
+        "MainLocation": "Block-51-BH-4",
+        "SubLocation": "Block-51-BH-4-Cafe-1",
+        "Category": "Cafeteria",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Siya Refreshment",
+        "MainLocation": "Block-38",
+        "SubLocation": "Block-38-L5-Canteen",
+        "Category": "Cafeteria",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Kitchen Ette",
+        "MainLocation": "Block-45-BH-1",
+        "SubLocation": "Block-45-BH-1-Cafe",
+        "Category": "Cafeteria",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Kitchen Ette",
+        "MainLocation": "Block-9-GH-1",
+        "SubLocation": "Block-9-GH-1-Cafe1",
+        "Category": "Cafeteria",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Buzz",
+        "MainLocation": "Block-41-Market",
+        "SubLocation": "Block-41-Market Shed Food Court",
+        "Category": "Cafeteria",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "M/s PR Terrace Cafe",
+        "MainLocation": "Block-28",
+        "SubLocation": "Block-28-L5-Cafe-1",
+        "Category": "Cafeteria",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Wow Momo",
+        "MainLocation": "Block-11-GH-3",
+        "SubLocation": "Block-11-GH-3-L2-Canteen.1",
+        "Category": "Cafeteria",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Singh Car Wash",
+        "MainLocation": "Block-45-BH-1",
+        "SubLocation": "Block-45-BH-1-Carwash2",
+        "Category": "Car Wash",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "The English Monk",
+        "MainLocation": "Block-13",
+        "SubLocation": "Block-13- Room No.101",
+        "Category": "Career Service",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Aptiguide",
+        "MainLocation": "Block-13",
+        "SubLocation": "Block-13- Room No.210-Cabin No.-17",
+        "Category": "Career Service",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Externsclub Private Limited",
+        "MainLocation": "Block-13",
+        "SubLocation": "Block-13-210- Cubicle No.19",
+        "Category": "Career Service",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Jai Sai Computer",
+        "MainLocation": "Block-15",
+        "SubLocation": "Block-15- Shop No 320",
+        "Category": "Computer Cafe",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Common Services Centre",
+        "MainLocation": "Block-15",
+        "SubLocation": "Block-15- Shop No 311",
+        "Category": "Computer Cafe",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Impel Infosys",
+        "MainLocation": "Block-15",
+        "SubLocation": "Block-15- Shop No 304",
+        "Category": "Computer Repair, Services and Accessories",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Superdot Computer",
+        "MainLocation": "Block-15",
+        "SubLocation": "Block-15- Shop No 317",
+        "Category": "Computer Repair, Services and Accessories",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "LENOVO",
+        "MainLocation": "Block-15",
+        "SubLocation": "Block-15- Shop No 318",
+        "Category": "Computer Repair, Services and Accessories",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Touch Automation Pvt Ltd",
+        "MainLocation": "Block-15",
+        "SubLocation": "Block-15- Shop No 316",
+        "Category": "Computer Repair, Services and Accessories",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "VN Computers",
+        "MainLocation": "Block-15",
+        "SubLocation": "Block-15- Shop No 315",
+        "Category": "Computer Repair, Services and Accessories",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Blue Dart Express Ltd.",
+        "MainLocation": "Block-15",
+        "SubLocation": "Block-15- Shop No 303",
+        "Category": "Courier",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Amazon",
+        "MainLocation": "Block-15",
+        "SubLocation": "Block-15- Shop No 417",
+        "Category": "Courier Services",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Ecom Express Ltd",
+        "MainLocation": "Block-15",
+        "SubLocation": "Block-15- Shop No 404-1",
+        "Category": "Courier Services",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "AMAR COURIER SERVICE",
+        "MainLocation": "Block-15",
+        "SubLocation": "Block-15- Shop No 412-1",
+        "Category": "Courier Services",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Delhivery",
+        "MainLocation": "Block-15",
+        "SubLocation": "Block-15- Shop No 420.",
+        "Category": "Courier Services",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Xpressbees",
+        "MainLocation": "Block-15",
+        "SubLocation": "Block-15- Shop No 416",
+        "Category": "Courier Services",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Emm Aar International School",
+        "MainLocation": "Block-23-GH-5",
+        "SubLocation": "Block-23-GH-5-Creche",
+        "Category": "Crèche, Pre-Nursery School and Day Care",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Kamla Devi Smart shop",
+        "MainLocation": "Block-9-GH-1",
+        "SubLocation": "Block-9-GH-1-L2-Store",
+        "Category": "Departmental Store",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Departmental Store",
+        "MainLocation": "Block-11-GH-3",
+        "SubLocation": "Block-11-GH-3-L2",
+        "Category": "Departmental Store",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "W.S. Smith",
+        "MainLocation": "Block-41",
+        "SubLocation": "Block-41-Store",
+        "Category": "Departmental Store",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "W.S. Smith",
+        "MainLocation": "Block-45-BH-1",
+        "SubLocation": "Block-45-BH-1-L1-Store",
+        "Category": "Departmental Store",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "W.S. Smith",
+        "MainLocation": "Block-51-BH-4",
+        "SubLocation": "Block-51-BH-4-Store",
+        "Category": "Departmental Store",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "W.S. Smith",
+        "MainLocation": "Block-53-BH-5",
+        "SubLocation": "Block-53-BH-5-Store",
+        "Category": "Departmental Store",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "W.S. Smith",
+        "MainLocation": "Block-54-BH-6",
+        "SubLocation": "Block-54-BH-6-Store",
+        "Category": "Departmental Store",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Sanjay General Store ",
+        "MainLocation": "Block-23-GH-5",
+        "SubLocation": "Block-23-GH-5-L1",
+        "Category": "Departmental Store",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Le Broc",
+        "MainLocation": "Block-15",
+        "SubLocation": "Block-15- Shop No 101-1",
+        "Category": "Departmental Store",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Le Broc",
+        "MainLocation": "Block-48-BH-2",
+        "SubLocation": "Block-48-BH-2-Store",
+        "Category": "Departmental Store",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Le Broc",
+        "MainLocation": "Block-49-BH-3",
+        "SubLocation": "Block-49 Boys Hostel 3",
+        "Category": "Departmental Store",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "DSA Kites",
+        "MainLocation": "Block-1",
+        "SubLocation": "Golf Cart-10 Seats",
+        "Category": "E-Rickshaw",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "DSA Kites",
+        "MainLocation": "Block-1",
+        "SubLocation": "Golf Cart-5 Seats ",
+        "Category": "E-Rickshaw",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "DSA Kites",
+        "MainLocation": "Block-1",
+        "SubLocation": "Golf Cart-7 Seats ",
+        "Category": "E-Rickshaw",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Horse",
+        "MainLocation": "Block-5",
+        "SubLocation": "Block-5-nearby Animal house Warehouse",
+        "Category": "E-Rickshaw",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "SVS Services",
+        "MainLocation": "Block-15",
+        "SubLocation": "Block-15B Level 1",
+        "Category": "Entertainment Zone",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Varindhavan ",
+        "MainLocation": "Block-34-Market",
+        "SubLocation": "Block-34-Market-K25",
+        "Category": "Food Kiosks",
+        "ItemsOrFacilities": "Tea, coffee, samosa, Prantha, Rolls, Khatte valle ladoo"
+    },
+    {
+        "Name": "Varindhavan Bakery",
+        "MainLocation": "Block-45-Market",
+        "SubLocation": "Block-45-Market-K11",
+        "Category": "Food Kiosks",
+        "ItemsOrFacilities": "Lassi , Tea/Coffee/Ice tea, Expresso Coffee, Ice cream , Maggi"
+    },
+    {
+        "Name": "Momos Villa",
+        "MainLocation": "Block-2-Market",
+        "SubLocation": "Block-2-Market-K10",
+        "Category": "Food Kiosks",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Sandy Sandwich",
+        "MainLocation": "Block-45-Market",
+        "SubLocation": "Block-45-Market-K20",
+        "Category": "Food Kiosks",
+        "ItemsOrFacilities": "Grilled Sandwich, Burger, Pizza, Pasta/Salad, Frech Fries, Momos, Garlic Bread, Combo"
+    },
+    {
+        "Name": "Juice World",
+        "MainLocation": "Block-41",
+        "SubLocation": "Block-41-Market-K15-2",
+        "Category": "Food Kiosks",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Juice World",
+        "MainLocation": "Block-56-Market",
+        "SubLocation": "Block-56-Market-K16-1",
+        "Category": "Food Kiosks",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Aar Tee Foods",
+        "MainLocation": "Block-2-Market",
+        "SubLocation": "Block-2-Market-K23-24",
+        "Category": "Food Kiosks",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "SCF Chaamps &amp; kebabs",
+        "MainLocation": "Block-2-Market",
+        "SubLocation": "Block-2-Market-K25",
+        "Category": "Food Kiosks",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "AB Juice Bar",
+        "MainLocation": "Block-45-Market",
+        "SubLocation": "Block-45-Market-K5-1",
+        "Category": "Food Kiosks",
+        "ItemsOrFacilities": "Majito,  Juice , Shake, Fruit Salad , Anar Juice, Lime Soda"
+    },
+    {
+        "Name": "Rabach Cafe",
+        "MainLocation": "Block-56-Market",
+        "SubLocation": "Block-56-Market-K2",
+        "Category": "Food Kiosks",
+        "ItemsOrFacilities": "Poha, Nutri Kulcha, channa bhatura, momos"
+    },
+    {
+        "Name": "Bengali Bawarchi",
+        "MainLocation": "Block-34",
+        "SubLocation": "Block-34-Market-K18",
+        "Category": "Food Kiosks",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Veggie Gril",
+        "MainLocation": "Block-45-Market",
+        "SubLocation": "Block-45-Market-K12",
+        "Category": "Food Kiosks",
+        "ItemsOrFacilities": "Burger , Spring Roll, Pasta, Momos, Wrap Roll, Pizza"
+    },
+    {
+        "Name": "Payal Chat",
+        "MainLocation": "Block-34-Market",
+        "SubLocation": "Block-34-Market-K23",
+        "Category": "Food Kiosks",
+        "ItemsOrFacilities": "Thali, Pav Bhaji, Puri sabji, Burger, Wraps, Rice bowl, tikki, bhalla papri, samosa, kachori, pani puri, lime soda , French Fries, Pasta, Milk, bhatura chole, Kulcha /Naan/Channa , Chaat "
+    },
+    {
+        "Name": " Campus Fusion",
+        "MainLocation": "Block-56-Market",
+        "SubLocation": "Block-56-Market-K15-1",
+        "Category": "Food Kiosks",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Campus Fusion",
+        "MainLocation": "Block-2-Market",
+        "SubLocation": "Block-2-Market-K36-1",
+        "Category": "Food Kiosks",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Campus Fusion",
+        "MainLocation": "Block-45-Market",
+        "SubLocation": "Block-45-Market-K15",
+        "Category": "Food Kiosks",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "New Kikeez Parantha",
+        "MainLocation": "Block-2-Market",
+        "SubLocation": "Block-2-Market-K34",
+        "Category": "Food Kiosks",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "New Kikeez Parantha",
+        "MainLocation": "Block-56-Market",
+        "SubLocation": "Block-56-Market-K4",
+        "Category": "Food Kiosks",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Amritsari Kulcha King",
+        "MainLocation": "Block-45-Market",
+        "SubLocation": "Block-45-Market-K1",
+        "Category": "Food Kiosks",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Basant Icecreams",
+        "MainLocation": "Block-41-Market",
+        "SubLocation": "Block-41-Market-K1-1",
+        "Category": "Food Kiosks",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Green &amp;amp;amp;amp;amp;amp;amp; Proteins",
+        "MainLocation": "Block-41",
+        "SubLocation": "Block-41-Market-K18",
+        "Category": "Food Kiosks",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Lamba Juice Bar",
+        "MainLocation": "Block-56-Market",
+        "SubLocation": "Block-56-Market-K3",
+        "Category": "Food Kiosks",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Soya Protien House",
+        "MainLocation": "Block-41-Market",
+        "SubLocation": "Block-41-Market-K8",
+        "Category": "Food Kiosks",
+        "ItemsOrFacilities": "burger , Sandwich, Sub, Salads, Wraps, Sweet Potato, Healthy Shakes"
+    },
+    {
+        "Name": "Govind Food Corner",
+        "MainLocation": "Block-45-Market",
+        "SubLocation": "Block-45-Market-K37",
+        "Category": "Food Kiosks",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Govind Food Corner",
+        "MainLocation": "Block-45-Market",
+        "SubLocation": "Block-45-Market-K9",
+        "Category": "Food Kiosks",
+        "ItemsOrFacilities": "Lovely Bake all items , Aloo Puri, Channa kulcha, Poha, Channa Samosa, Bun Tikki"
+    },
+    {
+        "Name": "Oven Xpress",
+        "MainLocation": "Block-2-Market",
+        "SubLocation": "Block-2-Market-K31-32",
+        "Category": "Food Kiosks",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Pizza Express",
+        "MainLocation": "Block-2-Market",
+        "SubLocation": "Block-2-Market-K27-28",
+        "Category": "Food Kiosks",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Pizza Express",
+        "MainLocation": "Block-2-Market",
+        "SubLocation": "Block-2-Market-K29-30",
+        "Category": "Food Kiosks",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Snack Studio",
+        "MainLocation": "Block-2-Market",
+        "SubLocation": "Block-2-Market-K14-1",
+        "Category": "Food Kiosks",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Protein House",
+        "MainLocation": "Block-2-Market",
+        "SubLocation": "Block-2-Market-K19",
+        "Category": "Food Kiosks",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Protein House",
+        "MainLocation": "Block-45-Market",
+        "SubLocation": "Block-45-Market-K45",
+        "Category": "Food Kiosks",
+        "ItemsOrFacilities": "Burgers, wraps, Subs , Sandwich, Salad, crushers"
+    },
+    {
+        "Name": "Protein House",
+        "MainLocation": "Block-56-Market",
+        "SubLocation": "Block-56-Market-K5",
+        "Category": "Food Kiosks",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Snack Bar",
+        "MainLocation": "Block-2-Market",
+        "SubLocation": "Block-2-Market-K38",
+        "Category": "Food Kiosks",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Chennai Express",
+        "MainLocation": "Block-34-Market",
+        "SubLocation": "Block-34-Market-K26",
+        "Category": "Food Kiosks",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Jacked up Cafe",
+        "MainLocation": "Block-15",
+        "SubLocation": "Block-15- Shop No 605",
+        "Category": "Food Kiosks",
+        "ItemsOrFacilities": "Shakes, Mojitos, Coffee, sandwich , French Fries, pizza, Burger, Wraps"
+    },
+    {
+        "Name": "Jacked up Cafe",
+        "MainLocation": "Block-2-Market",
+        "SubLocation": "Block-2-Market-K1",
+        "Category": "Food Kiosks",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Embassy Cafe",
+        "MainLocation": "Block-18",
+        "SubLocation": "Block-18-Market-K2",
+        "Category": "Food Kiosks",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Mama's Kitchen",
+        "MainLocation": "Block-18",
+        "SubLocation": "Block-18-Market-K1",
+        "Category": "Food Kiosks",
+        "ItemsOrFacilities": "Prantha"
+    },
+    {
+        "Name": "Yummy Kitchen",
+        "MainLocation": "Block-45-Market",
+        "SubLocation": "Block-45-Market-K21",
+        "Category": "Food Kiosks",
+        "ItemsOrFacilities": "Grilled Sandwich, Burger, Pizza, Wraps, Nachos/ Tacos, Majito,  Garlic Bread/fries"
+    },
+    {
+        "Name": "Telegu Vantillu",
+        "MainLocation": "Block-45-Market",
+        "SubLocation": "Block-45-Market-K16",
+        "Category": "Food Kiosks",
+        "ItemsOrFacilities": "Idli, Dosa, Vada, Punugulu, Bonda/Onion Bonda, Uggani Bhaji stuffed (All Without Samber)"
+    },
+    {
+        "Name": "Telegu Vantillu",
+        "MainLocation": "Block-45-Market",
+        "SubLocation": "Block-45-Market-K17",
+        "Category": "Food Kiosks",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "OM Sai Caters",
+        "MainLocation": "Block-20-Market",
+        "SubLocation": "Block-20-Market-K2",
+        "Category": "Food Kiosks",
+        "ItemsOrFacilities": "Thali, Rice bowl, patties , samosaa, burger, sandwich, pasta, ice tea, wrap, maggie, momos , prantha, Milk Shakes, tea, coffee"
+    },
+    {
+        "Name": "Fresh Juice",
+        "MainLocation": "Block-18",
+        "SubLocation": "Block-18-Market-K3",
+        "Category": "Food Kiosks",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "New Fresh Food Mess",
+        "MainLocation": "Block-18",
+        "SubLocation": "Block-18-Market-K4",
+        "Category": "Food Kiosks",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "The Belgiajn Waffle Co",
+        "MainLocation": "Block-2-Market",
+        "SubLocation": "Block-2-Market-K42",
+        "Category": "Food Kiosks",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Khao Piyo",
+        "MainLocation": "Block-45-Market",
+        "SubLocation": "Block-45-Market-K7",
+        "Category": "Food Kiosks",
+        "ItemsOrFacilities": "Litti Chokha, Veg Roll, Chaat, Pav Bhaji , Momos    , Khichdi , Vada Pav"
+    },
+    {
+        "Name": "Chai Garam",
+        "MainLocation": "Block-41-Market",
+        "SubLocation": "Block-41-Market-K20",
+        "Category": "Food Kiosks",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Fruit Shoot",
+        "MainLocation": "Block-45-Market",
+        "SubLocation": "Block-45-Market-K13-1",
+        "Category": "Food Kiosks",
+        "ItemsOrFacilities": "Fresh Juices, Shakes, Lassi, Fruit Salad, Ice Cream, Paan, Rabri Faluda"
+    },
+    {
+        "Name": "Mast Banarasi Paan",
+        "MainLocation": "Block-2-Market",
+        "SubLocation": "Block-2-Market-K39",
+        "Category": "Food Kiosks",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Indian Food",
+        "MainLocation": "Block-2-Market",
+        "SubLocation": "Block-2-Market-K13-1",
+        "Category": "Food Kiosks",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Nepali Swadh",
+        "MainLocation": "Block-34-Market",
+        "SubLocation": "Block-34-Market-K4-1",
+        "Category": "Food Kiosks",
+        "ItemsOrFacilities": "Thupka, momos, pasta, pizza, French Fries, Honey Chilli potato, Chilli potato, hot dog , wraps"
+    },
+    {
+        "Name": "Hangouts",
+        "MainLocation": "Block-2-Market",
+        "SubLocation": "Block-2-Market-K15-1",
+        "Category": "Food Kiosks",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Hangouts",
+        "MainLocation": "Block-45-Market",
+        "SubLocation": "Block-45-Market-K24",
+        "Category": "Food Kiosks",
+        "ItemsOrFacilities": "Idli, Dosa, Vada, Punugulu, Bonda/Onion Bonda, Uggani /Borugu (All Without Samber)"
+    },
+    {
+        "Name": "Hangouts",
+        "MainLocation": "Block-45-Market",
+        "SubLocation": "Block-45-Market-K25-1",
+        "Category": "Food Kiosks",
+        "ItemsOrFacilities": "Poori/Bhutra/Aloo Sabji, Raggi Sanket, Pongal, Purnalu/Malpuri, Jabebi "
+    },
+    {
+        "Name": "Kairav Fast Food",
+        "MainLocation": "Block-41-Market",
+        "SubLocation": "Block-41-Market-K11",
+        "Category": "Food Kiosks",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Desi Urban Chai",
+        "MainLocation": "Block-34-Market",
+        "SubLocation": "Block-34-Market-K21",
+        "Category": "Food Kiosks",
+        "ItemsOrFacilities": "Tea , Coffee, Cold Coffee, sandwich , burger, patties , shakes , French Fries, pasta, pizza , Bun Maska"
+    },
+    {
+        "Name": "Desi Urban Chai",
+        "MainLocation": "Block-34-Market",
+        "SubLocation": "Block-34-Market-K22",
+        "Category": "Food Kiosks",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Pakka Adda",
+        "MainLocation": "Block-45-Market",
+        "SubLocation": "Block-45-Market-K23-1",
+        "Category": "Food Kiosks",
+        "ItemsOrFacilities": "Noodles, Momos, Potato Dishes (fried bowl), Sweet Corn, Chilly paneer , Kathi Roll, Sandwich , Pizza, Pasta/Salad, Momos, Jelabi, Wrap roll, Burger"
+    },
+    {
+        "Name": "Taste Spot",
+        "MainLocation": "Block-34-Market",
+        "SubLocation": "Block-34-Market-K16-3",
+        "Category": "Food Kiosks",
+        "ItemsOrFacilities": "Puri Chole , Naan Chole, Pav Bhaji, Sandwich "
+    },
+    {
+        "Name": "Govind Fresh Bites",
+        "MainLocation": "Block-2-Market",
+        "SubLocation": "Block-2-Market-K26-1",
+        "Category": "Food Kiosks",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Backyard Bowls",
+        "MainLocation": "Block-2-Market",
+        "SubLocation": "Block-2-Market-K7",
+        "Category": "Food Kiosks",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Krishna South Indian Food",
+        "MainLocation": "Block-2-Market",
+        "SubLocation": "Block-2-Market-K11-1",
+        "Category": "Food Kiosks",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Tummy Charger",
+        "MainLocation": "Block-45-Market",
+        "SubLocation": "Block-45-Market-K4-1",
+        "Category": "Food Kiosks",
+        "ItemsOrFacilities": "Burger , Noodles, Honey Chilli Potato, Momos, French Fries, Manchurian, Rolls, Combo"
+    },
+    {
+        "Name": "Master Chef Kitchen",
+        "MainLocation": "Block-45-Market",
+        "SubLocation": "Block-45-Market-K3-1",
+        "Category": "Food Kiosks",
+        "ItemsOrFacilities": "Burger , Noodles, Honey Chilli Potato, Momos, French Fries, Manchurian"
+    },
+    {
+        "Name": "Northern Delight",
+        "MainLocation": "Block-34-Market",
+        "SubLocation": "Block-34-Market-K32-1",
+        "Category": "Food Kiosks",
+        "ItemsOrFacilities": "Veg Roll, liti chokha , Tea, Samosaa, Poori sabji, French Fries, burger , Momos "
+    },
+    {
+        "Name": "The Tandoori Hub",
+        "MainLocation": "Block-2-Market",
+        "SubLocation": "Block-2-Market-K20-1",
+        "Category": "Food Kiosks",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "The Tandoori Hub",
+        "MainLocation": "Block-34-Market",
+        "SubLocation": "Block-34-Market-K10",
+        "Category": "Food Kiosks",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "The Tandoori Hub",
+        "MainLocation": "Block-34-Market",
+        "SubLocation": "Block-34-Market-K9",
+        "Category": "Food Kiosks",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Chai Sutta Bar",
+        "MainLocation": "Block-2-Market",
+        "SubLocation": "Block-2-Market-K6",
+        "Category": "Food Kiosks",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Chai Sutta Bar",
+        "MainLocation": "Block-2-Market",
+        "SubLocation": "Block-2-Market-K9-1",
+        "Category": "Food Kiosks",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Amul Ice Cream Parlour",
+        "MainLocation": "Block-45-Market",
+        "SubLocation": "Block-45-Market-K31-1",
+        "Category": "Food Kiosks",
+        "ItemsOrFacilities": "ice cream, Sunday's , shakes, amul products "
+    },
+    {
+        "Name": "Chaat Current",
+        "MainLocation": "Block-41",
+        "SubLocation": "Block-41-Market-K16-1",
+        "Category": "Food Kiosks",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "A Pizza Bar",
+        "MainLocation": "Block-41-Market",
+        "SubLocation": "Block-41-Market-K3-4",
+        "Category": "Food Kiosks",
+        "ItemsOrFacilities": "Pizza, Burger, Sandwich, Momos, French Fries, Mojitos, Pasta"
+    },
+    {
+        "Name": "Madurai Special",
+        "MainLocation": "Block-45-Market",
+        "SubLocation": "Block-45-Market-K30-1",
+        "Category": "Food Kiosks",
+        "ItemsOrFacilities": "Dosa , Idli, Vada, Paniyaaram"
+    },
+    {
+        "Name": "Nanki Foods",
+        "MainLocation": "Block-45-Market",
+        "SubLocation": "Block-45-Market-K34-1",
+        "Category": "Food Kiosks",
+        "ItemsOrFacilities": "Paneer Tikka, Soya Masala chaap, Mushrrom Tikka, Paneer Wrap, Doner Kebab , Potato wedges/Cheesy fries, Kulcha /Naan/Channa "
+    },
+    {
+        "Name": "Fun Byts",
+        "MainLocation": "Block-34-Market",
+        "SubLocation": "Block-34-Market-K3",
+        "Category": "Food Kiosks",
+        "ItemsOrFacilities": "Sandwich , Sub, burger , pizza, Momos, French Fries, Honey Chilli potato, Chilli potato"
+    },
+    {
+        "Name": "Kitchen Ette Food and Drinks",
+        "MainLocation": "Block-41",
+        "SubLocation": "Block-41-Market-K13-14",
+        "Category": "Food Kiosks",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Protein O Shakes",
+        "MainLocation": "Block-34-Market",
+        "SubLocation": "Block-34-Market-K24",
+        "Category": "Food Kiosks",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Yummy Food Loverz",
+        "MainLocation": "Block-2-Market",
+        "SubLocation": "Block-2-Market-K16-1-K17-1",
+        "Category": "Food Kiosks",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Shakes Fusion",
+        "MainLocation": "Block-34-Market",
+        "SubLocation": "Block-34-Market-K11-1",
+        "Category": "Food Kiosks",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Tealogy",
+        "MainLocation": "Block-34-Market",
+        "SubLocation": "Block-34-Market-K2",
+        "Category": "Food Kiosks",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "North East Kitchen",
+        "MainLocation": "Block-34-Market",
+        "SubLocation": "Block-34-Market-K19",
+        "Category": "Food Kiosks",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Chai Nagri",
+        "MainLocation": "Block-56-Market",
+        "SubLocation": "Block-56-Market-K7",
+        "Category": "Food Kiosks",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Roll Xpress and House of Candy",
+        "MainLocation": "Block-45-Market",
+        "SubLocation": "Block-45-Market-K37-38-1",
+        "Category": "Food Kiosks",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Babi Kitchen",
+        "MainLocation": "Block-56-Market",
+        "SubLocation": "Block-56-Market-K8-1",
+        "Category": "Food Kiosks",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Taste of Punjab",
+        "MainLocation": "Block-41-Market",
+        "SubLocation": "Block-41-Market-K5-1",
+        "Category": "Food Kiosks",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Amritsari Zaika",
+        "MainLocation": "Block-34-Market",
+        "SubLocation": "Block-34-Market-K12-1",
+        "Category": "Food Kiosks",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Apna Coffee Wala",
+        "MainLocation": "Block-45-Market",
+        "SubLocation": "Block-45-Market-K18-2",
+        "Category": "Food Kiosks",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Rolls On",
+        "MainLocation": "Block-34-Market",
+        "SubLocation": "Block-34-Market-K20-1",
+        "Category": "Food Kiosks",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Tummy Talks",
+        "MainLocation": "Block-2-Market",
+        "SubLocation": "Block-2-Market-K2",
+        "Category": "Food Kiosks",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Khao Piyo 2",
+        "MainLocation": "Block-34-Market",
+        "SubLocation": "Block-34-Market-K8-2",
+        "Category": "Food Kiosks",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "La Pinoz Pizza",
+        "MainLocation": "Block-41-Market",
+        "SubLocation": "Block-41-Market-K4",
+        "Category": "Food Kiosks",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Hamdard Foods India",
+        "MainLocation": "Block-41-Market",
+        "SubLocation": "Block-41-Market-K10-2",
+        "Category": "Food Kiosks",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "The Hungry Panda",
+        "MainLocation": "Block-45-Market",
+        "SubLocation": "Block-45-Market-K22",
+        "Category": "Food Kiosks",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "South City Cafe",
+        "MainLocation": "Block-41-Market",
+        "SubLocation": "Block-41-Market-K7.",
+        "Category": "Food Kiosks",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "A Kathi Rolls",
+        "MainLocation": "Block-41-Market",
+        "SubLocation": "Block-41-Market-K6.",
+        "Category": "Food Kiosks",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "JJS Jiman Jeemo Sa",
+        "MainLocation": "Block-2-Market",
+        "SubLocation": "Block-2-Market-K21.",
+        "Category": "Food Kiosks",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "JJS Jiman Jeemo Sa",
+        "MainLocation": "Block-2-Market",
+        "SubLocation": "Block-2-Market-K22.",
+        "Category": "Food Kiosks",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Nescafe",
+        "MainLocation": "Block-2-Market",
+        "SubLocation": "Block-2-Market-K4-1.",
+        "Category": "Food Kiosks",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Nescafe",
+        "MainLocation": "Block-41-Market",
+        "SubLocation": "Block-41-Market-K16-2.",
+        "Category": "Food Kiosks",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Nescafe",
+        "MainLocation": "Block-56-Market",
+        "SubLocation": "Block-56-Market-K10-2.",
+        "Category": "Food Kiosks",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Varindavan South Indian",
+        "MainLocation": "Block-34-Market",
+        "SubLocation": "Block-34-Market-K7-2",
+        "Category": "Food Kiosks",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Rolls Empire",
+        "MainLocation": "Block-2-Market",
+        "SubLocation": "Block-2-Market-K18.",
+        "Category": "Food Kiosks",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Wow Momo",
+        "MainLocation": "Block-2-Market",
+        "SubLocation": "Block-2-Market-Food Truck",
+        "Category": "Food Kiosks",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Wow Momo",
+        "MainLocation": "Block-34-Market",
+        "SubLocation": "Block-34-Market-K13.1",
+        "Category": "Food Kiosks",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Wow Momo",
+        "MainLocation": "Block-45-Market",
+        "SubLocation": "Block-45-Market-K14",
+        "Category": "Food Kiosks",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Kannu Ki Chai",
+        "MainLocation": "Block-41-Market",
+        "SubLocation": "Block-41-Market-K9-3",
+        "Category": "Food Kiosks",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Wada Pav Café",
+        "MainLocation": "Block-2-Market",
+        "SubLocation": "Block-2-Market-K12-3",
+        "Category": "Food Kiosks",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Lovely Sweets",
+        "MainLocation": "Block-15",
+        "SubLocation": "Block-15- Shop No 201,202 & 203",
+        "Category": "Food Shops",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Dominos Pizza",
+        "MainLocation": "Block-15",
+        "SubLocation": "Block-15- Shop No 505,506 & 507",
+        "Category": "Food Shops",
+        "ItemsOrFacilities": "pizza, Soft drink, Garlic Breads, burger"
+    },
+    {
+        "Name": "Sachdeva Fruit Juice &amp;amp; Refreshment",
+        "MainLocation": "Block-15",
+        "SubLocation": "Block-15- Shop No 504",
+        "Category": "Food Shops",
+        "ItemsOrFacilities": "Fresh Juices, Shakes, Lassi, Mojitoes, Fresh Lime soda, Tea, Coffee, Burger, Maggi, Fruit salad"
+    },
+    {
+        "Name": "Cafe Arabica",
+        "MainLocation": "Block-15",
+        "SubLocation": "Block-15- Shop No 606",
+        "Category": "Food Shops",
+        "ItemsOrFacilities": "Coffee, Shakes, sandwich , Wraps, Burger, pizza, Pasta"
+    },
+    {
+        "Name": "Symposium",
+        "MainLocation": "Block-15",
+        "SubLocation": "Block-15- Shop No 508",
+        "Category": "Food Shops",
+        "ItemsOrFacilities": "Burger, Rice, Pasta, sandwich , pizza, Noodles, Shakes"
+    },
+    {
+        "Name": "Candian Pizza",
+        "MainLocation": "Block-15",
+        "SubLocation": "Block-15-Shop No104",
+        "Category": "Food Shops",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "ChaiVyanjan",
+        "MainLocation": "Block-15",
+        "SubLocation": "Block-15- Shop No 511",
+        "Category": "Food Shops",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Schmitten",
+        "MainLocation": "Block-15",
+        "SubLocation": "Block-15- Shop No 509-2",
+        "Category": "Food Shops",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Dosa Plaza",
+        "MainLocation": "Block-15",
+        "SubLocation": "Block-15- Shop No 603",
+        "Category": "Food Shops",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Protein O Shakes",
+        "MainLocation": "Block-15",
+        "SubLocation": "Block-15- Shop No 604",
+        "Category": "Food Shops",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Mom's Kitchen",
+        "MainLocation": "Block-15",
+        "SubLocation": "Block-15- Shop No 608-1",
+        "Category": "Food Shops",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Roll Xpress and House of Candy",
+        "MainLocation": "Block-15",
+        "SubLocation": "Block-15- Shop No 512",
+        "Category": "Food Shops",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Cafe 180'5",
+        "MainLocation": "Block-15",
+        "SubLocation": "Block-15- Shop No 610",
+        "Category": "Food Shops",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Chicago Delights",
+        "MainLocation": "Block-15",
+        "SubLocation": "Block-15- Shop No 503.1",
+        "Category": "Food Shops",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Taco Town Cafe",
+        "MainLocation": "Block-15",
+        "SubLocation": "Block-15- Shop No 609-2",
+        "Category": "Food Shops",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Wow Momo",
+        "MainLocation": "Block-15",
+        "SubLocation": "Block-15- Shop No 510.1",
+        "Category": "Food Shops",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Paul Merchant Ltd.",
+        "MainLocation": "Block-15",
+        "SubLocation": "Block-15- Shop No 312",
+        "Category": "Foreign Exchange",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Smart Choice",
+        "MainLocation": "Block-15",
+        "SubLocation": "Block-15- Shop No 213",
+        "Category": "Garments",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Fashion Gallery",
+        "MainLocation": "Block-15",
+        "SubLocation": "Block-15- Shop No 319",
+        "Category": "Garments",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Jeans Camp",
+        "MainLocation": "Block-15",
+        "SubLocation": "Block-15- Shop No 419",
+        "Category": "Garments / Apparel",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Sonu Fashion",
+        "MainLocation": "Block-15",
+        "SubLocation": "Block-15- Shop No 305",
+        "Category": "Garments / Apparel",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Top Notch Clothing",
+        "MainLocation": "Block-15",
+        "SubLocation": "Block-15- Shop No 413-1",
+        "Category": "Garments / Apparel",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Serving U",
+        "MainLocation": "Block-15",
+        "SubLocation": "Block-15- Shop No 409",
+        "Category": "Garments / Apparel",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Tracer Shoes",
+        "MainLocation": "Block-8",
+        "SubLocation": "Block-8-Outside",
+        "Category": "Garments/Shoes",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Nivia Sports",
+        "MainLocation": "Block-15",
+        "SubLocation": "Block-15- Shop No 212",
+        "Category": "Garments/Shoes",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "DSA Kites",
+        "MainLocation": "Block-1",
+        "SubLocation": "Block-1-Charging Point",
+        "Category": "General",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "DSA Kites",
+        "MainLocation": "Block-48-Market",
+        "SubLocation": "Block-48-Market-K43",
+        "Category": "General",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "foodie lover",
+        "MainLocation": "Block-45-Market",
+        "SubLocation": "Block-45-Market-K35",
+        "Category": "General",
+        "ItemsOrFacilities": "Idli, Dosa, Vada, Punugulu, Bonda/Onion Bonda, Uggani/Upma (All Without Samber)I"
+    },
+    {
+        "Name": "WeFixD",
+        "MainLocation": "Block-13",
+        "SubLocation": "Incubation Center, Block-13-108, Cubicle No.5",
+        "Category": "General",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "ISIEINDIA",
+        "MainLocation": "Block-13",
+        "SubLocation": "Block-13-Room no.210",
+        "Category": "General",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Kolkata Lazeez Kathi Roll",
+        "MainLocation": "Block-56-Market",
+        "SubLocation": "Block-56-Market-K6-2",
+        "Category": "General",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Klean Bharat Solutions",
+        "MainLocation": "Block-15",
+        "SubLocation": "Block-15-Klean Bharat",
+        "Category": "General",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Kulhad and Kathi Rolls",
+        "MainLocation": "Block-41-Market",
+        "SubLocation": "Block-41-Market-K17-2",
+        "Category": "General",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Yum-moz",
+        "MainLocation": "Block-2-Market",
+        "SubLocation": "Block-2-Market-K37-1",
+        "Category": "General",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Heart of Banaras",
+        "MainLocation": "Block-45-Market",
+        "SubLocation": "Block-45-Market-K8-1",
+        "Category": "General",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Crispy Eden",
+        "MainLocation": "Block-45-Market",
+        "SubLocation": "Block-45-Market-K29-2",
+        "Category": "General",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Sachdeva Luggage and Handloom",
+        "MainLocation": "Block-15",
+        "SubLocation": "Block-15- Shop No 307",
+        "Category": "Gift Gallery",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Gift Gallery",
+        "MainLocation": "Block-15",
+        "SubLocation": "Block-15- Shop No 215",
+        "Category": "Gift Gallery",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Sachdeva Luggage and Handloom",
+        "MainLocation": "Block-15",
+        "SubLocation": "Block-15- Shop No 306",
+        "Category": "Gift Shop and Luggage etc",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Fitness Edge",
+        "MainLocation": "Block-15",
+        "SubLocation": "Block-15 Level 8",
+        "Category": "Gym",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Kwality Walls",
+        "MainLocation": "Block-2-Market",
+        "SubLocation": "Block-2-Market-Cart-2",
+        "Category": "Ice-Cream Carts",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Kwality Walls",
+        "MainLocation": "Block-34-Market",
+        "SubLocation": "Block-34-Market-Cart-2",
+        "Category": "Ice-Cream Carts",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Kwality Walls",
+        "MainLocation": "Block-41-Market",
+        "SubLocation": "Block-41-Market-Cart-2",
+        "Category": "Ice-Cream Carts",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Kwality Walls",
+        "MainLocation": "Block-45-Market",
+        "SubLocation": "Block-45-Market-Cart-1",
+        "Category": "Ice-Cream Carts",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Kwality Walls",
+        "MainLocation": "Block-8",
+        "SubLocation": "Block-8-Cart-2",
+        "Category": "Ice-Cream Carts",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Amul Ice Cream Parlour",
+        "MainLocation": "Block-2-Market",
+        "SubLocation": "Block-2-Market-K3",
+        "Category": "Ice-Cream Parlour",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Tongue Twisters",
+        "MainLocation": "Block-56-Market",
+        "SubLocation": "Block-56-Market-K1.",
+        "Category": "Ice-Cream Parlour",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Mangla Launders",
+        "MainLocation": "Block-11-GH-3",
+        "SubLocation": "Block-11-GH-3-L1",
+        "Category": "Laundry",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Mangla Launders",
+        "MainLocation": "Block-23-GH-5",
+        "SubLocation": "Block-23-GH-5-L1-1",
+        "Category": "Laundry",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Mangla Launders",
+        "MainLocation": "Block-41",
+        "SubLocation": "Block-41B-Lobby",
+        "Category": "Laundry",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Mangla Launders",
+        "MainLocation": "Block-45-BH-1",
+        "SubLocation": "Block-45-BH-1-L1-Laundry",
+        "Category": "Laundry",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Mangla Launders",
+        "MainLocation": "Block-50-BH-7",
+        "SubLocation": "Block-50-BH-7-Laundry",
+        "Category": "Laundry",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Mangla Launders",
+        "MainLocation": "Block-9-GH-1",
+        "SubLocation": "Block-9-GH-1-L1",
+        "Category": "Laundry",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Washing Basket",
+        "MainLocation": "Block-13",
+        "SubLocation": "Block-13-110-Cubicle No.1",
+        "Category": "Laundry",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Dhobi Clinic",
+        "MainLocation": "Block-40",
+        "SubLocation": "Block-40-L3-Room No. 313.1",
+        "Category": "Laundry",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Dhobi Clinic",
+        "MainLocation": "Block-48-BH-2",
+        "SubLocation": "Block-48-BH-2-Laundry-1",
+        "Category": "Laundry",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Dhobi Clinic",
+        "MainLocation": "Block-49-BH-3",
+        "SubLocation": "Block-49-BH-3-Laundry-1",
+        "Category": "Laundry",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Dhobi Clinic",
+        "MainLocation": "Block-50-BH-7",
+        "SubLocation": "Block-50-BH-7-Laundry1.1",
+        "Category": "Laundry",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Dhobi Clinic",
+        "MainLocation": "Block-51-BH-4",
+        "SubLocation": "Block-51-BH-4-Laundry-1",
+        "Category": "Laundry",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Dhobi Clinic                                       ",
+        "MainLocation": "Block-53-BH-5",
+        "SubLocation": "Block-53-BH-5-Laundry-1",
+        "Category": "Laundry",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Dhobi Clinic",
+        "MainLocation": "Block-54-BH-6",
+        "SubLocation": "Block-54-BH-6-Laundry-1",
+        "Category": "Laundry",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Nexpathy Diagnostic Lab",
+        "MainLocation": "Block-3",
+        "SubLocation": "Block-3-Lab.1",
+        "Category": "Medical Lab",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Bengali Bawarchi",
+        "MainLocation": "Block-48-BH-2",
+        "SubLocation": "Block-48-BH-2-Cafe",
+        "Category": "Mess",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Neel Kanth Refresments",
+        "MainLocation": "Block-56",
+        "SubLocation": "Block-56-Cafe",
+        "Category": "Mess",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "NeelKanth",
+        "MainLocation": "Block-48-BH-2",
+        "SubLocation": "Block-48-BH-2-L1-Mess",
+        "Category": "Mess",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Sai Mess",
+        "MainLocation": "Block-9-GH-1",
+        "SubLocation": "Block-9-GH-1-Mess",
+        "Category": "Mess",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "New Fresh Food Mess",
+        "MainLocation": "Block-11-GH-3",
+        "SubLocation": "Block-11-GH-3-Mess",
+        "Category": "Mess",
+        "ItemsOrFacilities": "Tea, coffee, Milk, samosa, Momos, Noodles , bhatura chole, Kulcha /Naan/Channa , Fried rice , burger , sandwich , Honey Chilli Potato,  Chilli Potato, Puri Chole "
+    },
+    {
+        "Name": "New Fresh Food Mess",
+        "MainLocation": "Block-22-GH-6",
+        "SubLocation": "Block-22-GH-6-L1-Mess",
+        "Category": "Mess",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Bhawani Mess",
+        "MainLocation": "Block-54-BH-6",
+        "SubLocation": "Block-54-BH-6-Mess-M2",
+        "Category": "Mess",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Maa Ambay Mess",
+        "MainLocation": "Block-53-BH-5",
+        "SubLocation": "Block-53-BH-5-Mess-M2",
+        "Category": "Mess",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Jai Surya Dev Mess",
+        "MainLocation": "Block-12-GH-4",
+        "SubLocation": "Block-12-GH-4-L1-Mess",
+        "Category": "Mess",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Jai Surya Dev Mess",
+        "MainLocation": "Block-49-BH-3",
+        "SubLocation": "Block-49-BH-3-Mess",
+        "Category": "Mess",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "M/s Anpurna Mess",
+        "MainLocation": "Block-45-BH-1",
+        "SubLocation": "Block-45-BH-1-Mess",
+        "Category": "Mess",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Aarav Food Mess",
+        "MainLocation": "Block-41",
+        "SubLocation": "Block-46-Shed-Mess",
+        "Category": "Mess",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Suvidha Caters",
+        "MainLocation": "Block-10-GH-2",
+        "SubLocation": "Block-10-GH-2-L1-2",
+        "Category": "Mess",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Shiv Shankar Caters",
+        "MainLocation": "Block-51-BH-4",
+        "SubLocation": "Block-51-BH-4-Mess",
+        "Category": "Mess",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Student Mess",
+        "MainLocation": "Block-40",
+        "SubLocation": "Block-40-Mess",
+        "Category": "Mess",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Student Mess",
+        "MainLocation": "Block-50-BH-7",
+        "SubLocation": "Block-50-BH-7-Mess",
+        "Category": "Mess",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Student Mess",
+        "MainLocation": "Block-54-BH-6",
+        "SubLocation": "Block-54-BH-6-Mess-M1",
+        "Category": "Mess",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Apna Zaika",
+        "MainLocation": "Block-49-BH-3",
+        "SubLocation": "Block-49-BH-3-Cafe",
+        "Category": "Mess",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Apna Zaika",
+        "MainLocation": "Block-56",
+        "SubLocation": "Block-56-Café 2",
+        "Category": "Mess",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Namdhari Foods &amp;amp; Co",
+        "MainLocation": "Block-41",
+        "SubLocation": "Block-46-Shed-Mess 2-1",
+        "Category": "Mess",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Sharma Mess Services",
+        "MainLocation": "Block-45-BH-1",
+        "SubLocation": "Block-45-BH-1-Mess-M2",
+        "Category": "Mess",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Tripti",
+        "MainLocation": "Block-23-GH-5",
+        "SubLocation": "Block-23-GH-5-Cafe-1.1",
+        "Category": "Mess",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Indian Post",
+        "MainLocation": "Block-41",
+        "SubLocation": "Block-41-L1-PostOffice",
+        "Category": "Misc(Chemist Shop, Post Office, Cycle Shop,Car Wash & Cable)",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "M/s Geeta Medico",
+        "MainLocation": "Block-3",
+        "SubLocation": "Block-3-L2-Medical",
+        "Category": "Misc(Chemist Shop, Post Office, Cycle Shop,Car Wash & Cable)",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Absolute Fit",
+        "MainLocation": "Block-47",
+        "SubLocation": "Block-47-Gym",
+        "Category": "Misc(Chemist Shop, Post Office, Cycle Shop,Car Wash & Cable)",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Eyekart",
+        "MainLocation": "Block-15",
+        "SubLocation": "Block-15- Shop No 314",
+        "Category": "Misc(Chemist Shop, Post Office, Cycle Shop,Car Wash & Cable)",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "HIMALAYA WELLNESS COMPANY",
+        "MainLocation": "Block-15",
+        "SubLocation": "Block-15- Shop No 210-1",
+        "Category": "Misc(Chemist Shop, Post Office, Cycle Shop,Car Wash & Cable)",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Sports Paradise",
+        "MainLocation": "Block-47",
+        "SubLocation": "Block-47- Swimming Pool",
+        "Category": "Misc(Chemist Shop, Post Office, Cycle Shop,Car Wash & Cable)",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "M/s Bharat Sanchar Nigam Limited",
+        "MainLocation": "Block-18",
+        "SubLocation": "Block-18-Tower 3",
+        "Category": "Mobile Poles",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "M/s Bharat Sanchar Nigam Limited",
+        "MainLocation": "Block-3",
+        "SubLocation": "Block-3-Tower",
+        "Category": "Mobile Poles",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "M/s Bharat Sanchar Nigam Limited",
+        "MainLocation": "Block-47",
+        "SubLocation": "Block-47-Tower",
+        "Category": "Mobile Poles",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "M/s Bharat Sanchar Nigam Limited",
+        "MainLocation": "Block-56",
+        "SubLocation": "Block-56-Tower 4",
+        "Category": "Mobile Poles",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Reliance Jio",
+        "MainLocation": "Block-10-GH-2",
+        "SubLocation": "Block-10-GH-2-L1-R123(IBS)",
+        "Category": "Mobile Poles",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Reliance Jio",
+        "MainLocation": "Block-10-GH-2",
+        "SubLocation": "Block-10-GH-2-L2-R233(IBS)",
+        "Category": "Mobile Poles",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Reliance Jio",
+        "MainLocation": "Block-10-GH-2",
+        "SubLocation": "Block-10-GH-2-L2-R246(IBS)",
+        "Category": "Mobile Poles",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Reliance Jio",
+        "MainLocation": "Block-10-GH-2",
+        "SubLocation": "Block-10-GH-2-L3(IBS)",
+        "Category": "Mobile Poles",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Reliance Jio",
+        "MainLocation": "Block-10-GH-2",
+        "SubLocation": "Block-10-GH-2-L3-R346(IBS)",
+        "Category": "Mobile Poles",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Reliance Jio",
+        "MainLocation": "Block-10-GH-2",
+        "SubLocation": "Block-10-GH-2-L4-R433(IBS)",
+        "Category": "Mobile Poles",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Reliance Jio",
+        "MainLocation": "Block-10-GH-2",
+        "SubLocation": "Block-10-GH-2-L4-R446(IBS)",
+        "Category": "Mobile Poles",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Reliance Jio",
+        "MainLocation": "Block-10-GH-2",
+        "SubLocation": "Block-10-GH-2-L5-R546(IBS)",
+        "Category": "Mobile Poles",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Reliance Jio",
+        "MainLocation": "Block-11-GH-3",
+        "SubLocation": "Block-11-GH-3-IBS",
+        "Category": "Mobile Poles",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Reliance Jio",
+        "MainLocation": "Block-11-GH-3",
+        "SubLocation": "Block-11-GH-3-L2-R231-IBS",
+        "Category": "Mobile Poles",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Reliance Jio",
+        "MainLocation": "Block-11-GH-3",
+        "SubLocation": "Block-11-GH-3-L3-R332-IBS",
+        "Category": "Mobile Poles",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Reliance Jio",
+        "MainLocation": "Block-12-GH-4",
+        "SubLocation": "Block-12-GH-4-L1-R117-IBS",
+        "Category": "Mobile Poles",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Reliance Jio",
+        "MainLocation": "Block-12-GH-4",
+        "SubLocation": "Block-12-GH-4-L2-IBS",
+        "Category": "Mobile Poles",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Reliance Jio",
+        "MainLocation": "Block-12-GH-4",
+        "SubLocation": "Block-12-GH-4-L2-R232-IBS",
+        "Category": "Mobile Poles",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Reliance Jio",
+        "MainLocation": "Block-12-GH-4",
+        "SubLocation": "Block-12-GH-4-L3-R333-IBS",
+        "Category": "Mobile Poles",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Reliance Jio",
+        "MainLocation": "Block-12-GH-4",
+        "SubLocation": "Block-12-GH-4-L4-R433-IBS",
+        "Category": "Mobile Poles",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Reliance Jio",
+        "MainLocation": "Block-12-GH-4",
+        "SubLocation": "Block-12-GH-4-L5-R533-IBS",
+        "Category": "Mobile Poles",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Reliance Jio",
+        "MainLocation": "Block-12-GH-4",
+        "SubLocation": "Block-12-GH-4-L6-R633-IBS",
+        "Category": "Mobile Poles",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Reliance Jio",
+        "MainLocation": "Block-15",
+        "SubLocation": "Block -15 IBS",
+        "Category": "Mobile Poles",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Reliance Jio",
+        "MainLocation": "Block-18",
+        "SubLocation": "Block-18-Tower 4",
+        "Category": "Mobile Poles",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Reliance Jio",
+        "MainLocation": "Block-2",
+        "SubLocation": "Block-2-Tower 1",
+        "Category": "Mobile Poles",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Reliance Jio",
+        "MainLocation": "Block-20",
+        "SubLocation": "Block-20-IBS",
+        "Category": "Mobile Poles",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Reliance Jio",
+        "MainLocation": "Block-20",
+        "SubLocation": "Block-20-Tower",
+        "Category": "Mobile Poles",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Reliance Jio",
+        "MainLocation": "Block-21",
+        "SubLocation": "Block-21-GH-5-IBS",
+        "Category": "Mobile Poles",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Reliance Jio",
+        "MainLocation": "Block-22-GH-6",
+        "SubLocation": "Block-22-GH-6B-IBS",
+        "Category": "Mobile Poles",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Reliance Jio",
+        "MainLocation": "Block-22-GH-6",
+        "SubLocation": "Block-22-GH-6B-IBS-2",
+        "Category": "Mobile Poles",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Reliance Jio",
+        "MainLocation": "Block-22-GH-6",
+        "SubLocation": "Block-22-GH-6B-L5-IBS",
+        "Category": "Mobile Poles",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Reliance Jio",
+        "MainLocation": "Block-22-GH-6",
+        "SubLocation": "Block-22-GH-6B-L5-R549-IBS",
+        "Category": "Mobile Poles",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Reliance Jio",
+        "MainLocation": "Block-22-GH-6",
+        "SubLocation": "Block-22-GH-6B-L6-IBS",
+        "Category": "Mobile Poles",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Reliance Jio",
+        "MainLocation": "Block-22-GH-6",
+        "SubLocation": "Block-22-GH-6B-L6-R649-IBS",
+        "Category": "Mobile Poles",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Reliance Jio",
+        "MainLocation": "Block-23-GH-5",
+        "SubLocation": "Block-23-GH-5-L2-R218-IBS",
+        "Category": "Mobile Poles",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Reliance Jio",
+        "MainLocation": "Block-23-GH-5",
+        "SubLocation": "Block-23-GH-5-L3-R318-IBS",
+        "Category": "Mobile Poles",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Reliance Jio",
+        "MainLocation": "Block-23-GH-5",
+        "SubLocation": "Block-23-GH-5A-L3-IBS",
+        "Category": "Mobile Poles",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Reliance Jio",
+        "MainLocation": "Block-23-GH-5",
+        "SubLocation": "Block-23-GH-5A-L5-IBS",
+        "Category": "Mobile Poles",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Reliance Jio",
+        "MainLocation": "Block-23-GH-5",
+        "SubLocation": "Block-23-GH-5B-L1-R105-IBS",
+        "Category": "Mobile Poles",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Reliance Jio",
+        "MainLocation": "Block-23-GH-5",
+        "SubLocation": "GH-5A,NEAR STAIR LEVEL-7 IBS",
+        "Category": "Mobile Poles",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Reliance Jio",
+        "MainLocation": "Block-25",
+        "SubLocation": "Block-25-L1-R103-IBS",
+        "Category": "Mobile Poles",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Reliance Jio",
+        "MainLocation": "Block-26",
+        "SubLocation": "Block 26-L2-R207-IBS",
+        "Category": "Mobile Poles",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Reliance Jio",
+        "MainLocation": "Block-27",
+        "SubLocation": "Block-27-L1-R107-IBS",
+        "Category": "Mobile Poles",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Reliance Jio",
+        "MainLocation": "Block-27",
+        "SubLocation": "Block-27-L5-R507-IBS",
+        "Category": "Mobile Poles",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Reliance Jio",
+        "MainLocation": "Block-28",
+        "SubLocation": "Block-28-L1-R107-IBS",
+        "Category": "Mobile Poles",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Reliance Jio",
+        "MainLocation": "Block-29",
+        "SubLocation": "Block 29-L1-R109-IBS",
+        "Category": "Mobile Poles",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Reliance Jio",
+        "MainLocation": "Block-32",
+        "SubLocation": "Block-32-Tower-E",
+        "Category": "Mobile Poles",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Reliance Jio",
+        "MainLocation": "Block-40",
+        "SubLocation": "Block-40-IBS",
+        "Category": "Mobile Poles",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Reliance Jio",
+        "MainLocation": "Block-40",
+        "SubLocation": "Block-40-L3-IBS",
+        "Category": "Mobile Poles",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Reliance Jio",
+        "MainLocation": "Block-45-BH-1",
+        "SubLocation": "Block-45-BH-1-Tower",
+        "Category": "Mobile Poles",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Reliance Jio",
+        "MainLocation": "Block-45-BH-1",
+        "SubLocation": "Block-45-BH-1A-L1-IBS",
+        "Category": "Mobile Poles",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Reliance Jio",
+        "MainLocation": "Block-45-BH-1",
+        "SubLocation": "Block-45-BH-1A-L3-IBS",
+        "Category": "Mobile Poles",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Reliance Jio",
+        "MainLocation": "Block-45-BH-1",
+        "SubLocation": "Block-45-BH-1A-L5-IBS",
+        "Category": "Mobile Poles",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Reliance Jio",
+        "MainLocation": "Block-45-BH-1",
+        "SubLocation": "Block-45-BH-1A-L6-IBS",
+        "Category": "Mobile Poles",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Reliance Jio",
+        "MainLocation": "Block-45-BH-1",
+        "SubLocation": "Block-45-BH-1A-L7-IBS",
+        "Category": "Mobile Poles",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Reliance Jio",
+        "MainLocation": "Block-45-BH-1",
+        "SubLocation": "Block-45-BH-1A-L8-IBS",
+        "Category": "Mobile Poles",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Reliance Jio",
+        "MainLocation": "Block-45-BH-1",
+        "SubLocation": "Block-45-BH-1A-L9-IBS",
+        "Category": "Mobile Poles",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Reliance Jio",
+        "MainLocation": "Block-45-BH-1",
+        "SubLocation": "Block-45-BH-1B-L1-IBS",
+        "Category": "Mobile Poles",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Reliance Jio",
+        "MainLocation": "Block-45-BH-1",
+        "SubLocation": "Block-45-BH-1B-L10-IBS",
+        "Category": "Mobile Poles",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Reliance Jio",
+        "MainLocation": "Block-45-BH-1",
+        "SubLocation": "Block-45-BH-1B-L2-IBS",
+        "Category": "Mobile Poles",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Reliance Jio",
+        "MainLocation": "Block-45-BH-1",
+        "SubLocation": "Block-45-BH-1B-L3-IBS",
+        "Category": "Mobile Poles",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Reliance Jio",
+        "MainLocation": "Block-45-BH-1",
+        "SubLocation": "Block-45-BH-1B-L4-IBS",
+        "Category": "Mobile Poles",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Reliance Jio",
+        "MainLocation": "Block-45-BH-1",
+        "SubLocation": "Block-45-BH-1B-L6-IBS",
+        "Category": "Mobile Poles",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Reliance Jio",
+        "MainLocation": "Block-45-BH-1",
+        "SubLocation": "Block-45-BH-1B-L7-IBS",
+        "Category": "Mobile Poles",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Reliance Jio",
+        "MainLocation": "Block-45-BH-1",
+        "SubLocation": "Block-45-BH-1B-L8-IBS",
+        "Category": "Mobile Poles",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Reliance Jio",
+        "MainLocation": "Block-45-BH-1",
+        "SubLocation": "Block-45-BH-1C-L1-IBS",
+        "Category": "Mobile Poles",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Reliance Jio",
+        "MainLocation": "Block-45-BH-1",
+        "SubLocation": "Block-45-BH-1C-L10-IBS",
+        "Category": "Mobile Poles",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Reliance Jio",
+        "MainLocation": "Block-45-BH-1",
+        "SubLocation": "Block-45-BH-1C-L2-IBS",
+        "Category": "Mobile Poles",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Reliance Jio",
+        "MainLocation": "Block-45-BH-1",
+        "SubLocation": "Block-45-BH-1C-L4-IBS",
+        "Category": "Mobile Poles",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Reliance Jio",
+        "MainLocation": "Block-45-BH-1",
+        "SubLocation": "Block-45-BH-1C-L6-IBS",
+        "Category": "Mobile Poles",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Reliance Jio",
+        "MainLocation": "Block-45-BH-1",
+        "SubLocation": "Block-45-BH-1C-L7-IBS",
+        "Category": "Mobile Poles",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Reliance Jio",
+        "MainLocation": "Block-45-BH-1",
+        "SubLocation": "Block-45-BH-1C-L8-IBS",
+        "Category": "Mobile Poles",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Reliance Jio",
+        "MainLocation": "Block-48-BH-2",
+        "SubLocation": "Block-48-BH-2-L3-IBS",
+        "Category": "Mobile Poles",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Reliance Jio",
+        "MainLocation": "Block-48-BH-2",
+        "SubLocation": "Block-48-BH-2-L5-IBS",
+        "Category": "Mobile Poles",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Reliance Jio",
+        "MainLocation": "Block-48-BH-2",
+        "SubLocation": "Block-48-BH-2-L7-IBS",
+        "Category": "Mobile Poles",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Reliance Jio",
+        "MainLocation": "Block-48-BH-2",
+        "SubLocation": "Block-48-BH-2-L9-IBS",
+        "Category": "Mobile Poles",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Reliance Jio",
+        "MainLocation": "Block-48-BH-2",
+        "SubLocation": "Block-48-BH-2-Mess-IBS",
+        "Category": "Mobile Poles",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Reliance Jio",
+        "MainLocation": "Block-48-BH-2",
+        "SubLocation": "Block-48-BH-2-WO-IBS",
+        "Category": "Mobile Poles",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Reliance Jio",
+        "MainLocation": "Block-49-BH-3",
+        "SubLocation": "Block-49-BH-3-L1-R110-IBS",
+        "Category": "Mobile Poles",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Reliance Jio",
+        "MainLocation": "Block-49-BH-3",
+        "SubLocation": "Block-49-BH-3-L3-IBS",
+        "Category": "Mobile Poles",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Reliance Jio",
+        "MainLocation": "Block-49-BH-3",
+        "SubLocation": "Block-49-BH-3-L5-IBS",
+        "Category": "Mobile Poles",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Reliance Jio",
+        "MainLocation": "Block-49-BH-3",
+        "SubLocation": "Block-49-BH-3-L7-IBS",
+        "Category": "Mobile Poles",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Reliance Jio",
+        "MainLocation": "Block-49-BH-3",
+        "SubLocation": "Block-49-BH-3-L9-IBS",
+        "Category": "Mobile Poles",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Reliance Jio",
+        "MainLocation": "Block-49-BH-3",
+        "SubLocation": "Block-49-BH-3A-WO-IBS",
+        "Category": "Mobile Poles",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Reliance Jio",
+        "MainLocation": "Block-49-BH-3",
+        "SubLocation": "Block-49-BH-3C-WO-IBS",
+        "Category": "Mobile Poles",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Reliance Jio",
+        "MainLocation": "Block-49-BH-3",
+        "SubLocation": "Block-49-BH-3D-L9-IBS",
+        "Category": "Mobile Poles",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Reliance Jio",
+        "MainLocation": "Block-50-BH-7",
+        "SubLocation": "Block-50-BH-7-InsideMess-IBS",
+        "Category": "Mobile Poles",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Reliance Jio",
+        "MainLocation": "Block-51-BH-4",
+        "SubLocation": "Block-51-BH-4-IBS",
+        "Category": "Mobile Poles",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Reliance Jio",
+        "MainLocation": "Block-51-BH-4",
+        "SubLocation": "Block-51-BH-4-L1-IBS",
+        "Category": "Mobile Poles",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Reliance Jio",
+        "MainLocation": "Block-51-BH-4",
+        "SubLocation": "Block-51-BH-4-Mess-IBS",
+        "Category": "Mobile Poles",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Reliance Jio",
+        "MainLocation": "Block-51-BH-4",
+        "SubLocation": "Block-51-BH-4-R309-IBS",
+        "Category": "Mobile Poles",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Reliance Jio",
+        "MainLocation": "Block-51-BH-4",
+        "SubLocation": "Block-51-BH-4-R709-IBS",
+        "Category": "Mobile Poles",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Reliance Jio",
+        "MainLocation": "Block-51-BH-4",
+        "SubLocation": "Block-51-BH-4B-R909-IBS",
+        "Category": "Mobile Poles",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Reliance Jio",
+        "MainLocation": "Block-51-BH-4",
+        "SubLocation": "Block-51-BH-4D-IBS",
+        "Category": "Mobile Poles",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Reliance Jio",
+        "MainLocation": "Block-51-BH-4",
+        "SubLocation": "Block-51-BH-4D-R409-IBS",
+        "Category": "Mobile Poles",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Reliance Jio",
+        "MainLocation": "Block-51-BH-4",
+        "SubLocation": "Block-51-BH-4D-R609-IBS",
+        "Category": "Mobile Poles",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Reliance Jio",
+        "MainLocation": "Block-51-BH-4",
+        "SubLocation": "Block-51-BH-4D-R809-IBS",
+        "Category": "Mobile Poles",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Reliance Jio",
+        "MainLocation": "Block-51-BH-4",
+        "SubLocation": "Block-51-BH-4E-R309-IBS",
+        "Category": "Mobile Poles",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Reliance Jio",
+        "MainLocation": "Block-51-BH-4",
+        "SubLocation": "Block-51-BH-4E-R509-IBS",
+        "Category": "Mobile Poles",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Reliance Jio",
+        "MainLocation": "Block-51-BH-4",
+        "SubLocation": "Block-51-BH-4E-R709-IBS",
+        "Category": "Mobile Poles",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Reliance Jio",
+        "MainLocation": "Block-51-BH-4",
+        "SubLocation": "Block-51-BH-4E-R909-IBS",
+        "Category": "Mobile Poles",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Reliance Jio",
+        "MainLocation": "Block-53-BH-5",
+        "SubLocation": "Bh-5B 9th level IBS",
+        "Category": "Mobile Poles",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Reliance Jio",
+        "MainLocation": "Block-53-BH-5",
+        "SubLocation": "Block-53-BH-5-IBS",
+        "Category": "Mobile Poles",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Reliance Jio",
+        "MainLocation": "Block-53-BH-5",
+        "SubLocation": "Block-53-BH-5-L1-IBS",
+        "Category": "Mobile Poles",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Reliance Jio",
+        "MainLocation": "Block-53-BH-5",
+        "SubLocation": "Block-53-BH-5-L2-IBS",
+        "Category": "Mobile Poles",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Reliance Jio",
+        "MainLocation": "Block-53-BH-5",
+        "SubLocation": "Block-53-BH-5-L3-IBS",
+        "Category": "Mobile Poles",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Reliance Jio",
+        "MainLocation": "Block-54-BH-6",
+        "SubLocation": "Block-54-BH-6-InsideMess-IBS1",
+        "Category": "Mobile Poles",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Reliance Jio",
+        "MainLocation": "Block-54-BH-6",
+        "SubLocation": "Block-54-BH-6-InsideMess-IBS2",
+        "Category": "Mobile Poles",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Reliance Jio",
+        "MainLocation": "Block-54-BH-6",
+        "SubLocation": "Block-54-BH-6-InsideMess-IBS3",
+        "Category": "Mobile Poles",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Reliance Jio",
+        "MainLocation": "Block-54-BH-6",
+        "SubLocation": "Block-54-BH-6-InsideMess-IBS4",
+        "Category": "Mobile Poles",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Reliance Jio",
+        "MainLocation": "Block-55",
+        "SubLocation": "Block-55-AO Office-IBS",
+        "Category": "Mobile Poles",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Reliance Jio",
+        "MainLocation": "Block-9-GH-1",
+        "SubLocation": "Block-9-GH-1-L1-IBS",
+        "Category": "Mobile Poles",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Reliance Jio",
+        "MainLocation": "Block-9-GH-1",
+        "SubLocation": "Block-9-GH-1-L2-IBS",
+        "Category": "Mobile Poles",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Reliance Jio",
+        "MainLocation": "Block-9-GH-1",
+        "SubLocation": "Block-9-GH-1-L2-R218-IBS",
+        "Category": "Mobile Poles",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Reliance Jio",
+        "MainLocation": "Block-9-GH-1",
+        "SubLocation": "Block-9-GH-1-L3-R341",
+        "Category": "Mobile Poles",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Reliance Jio",
+        "MainLocation": "Block-9-GH-1",
+        "SubLocation": "Block-9-GH-1-L4-R441-IBS",
+        "Category": "Mobile Poles",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Reliance Jio",
+        "MainLocation": "Block-9-GH-1",
+        "SubLocation": "Block-9-GH-1-L5-R541-IBS",
+        "Category": "Mobile Poles",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Reliance Jio",
+        "MainLocation": "Block-9-GH-1",
+        "SubLocation": "Block-9-GH-1L1-R101-IBS",
+        "Category": "Mobile Poles",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "RelianceJio",
+        "MainLocation": "Block-11-GH-3",
+        "SubLocation": "Block-11-GH-3-L1-R133-IBS",
+        "Category": "Mobile Poles",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "RelianceJio",
+        "MainLocation": "Block-11-GH-3",
+        "SubLocation": "Block-11-GH-3-L1-R261-IBS",
+        "Category": "Mobile Poles",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "RelianceJio",
+        "MainLocation": "Block-11-GH-3",
+        "SubLocation": "Block-11-GH-3-L1-R332-IBS",
+        "Category": "Mobile Poles",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "RelianceJio",
+        "MainLocation": "Block-11-GH-3",
+        "SubLocation": "Block-11-GH-3-L1-R347-IBS",
+        "Category": "Mobile Poles",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "RelianceJio",
+        "MainLocation": "Block-11-GH-3",
+        "SubLocation": "Block-11-GH-3-L1-R408-IBS",
+        "Category": "Mobile Poles",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "RelianceJio",
+        "MainLocation": "Block-11-GH-3",
+        "SubLocation": "Block-11-GH-3-L5-R521-IBS",
+        "Category": "Mobile Poles",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "RelianceJio",
+        "MainLocation": "Block-22-GH-6",
+        "SubLocation": "Block-22-GH-6-L3-IBS",
+        "Category": "Mobile Poles",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "RelianceJio",
+        "MainLocation": "Block-22-GH-6",
+        "SubLocation": "Block-22-GH-6A-L1-IBS",
+        "Category": "Mobile Poles",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "RelianceJio",
+        "MainLocation": "Block-22-GH-6",
+        "SubLocation": "Block-22-GH-6A-L3-IBS",
+        "Category": "Mobile Poles",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "RelianceJio",
+        "MainLocation": "Block-22-GH-6",
+        "SubLocation": "Block-22-GH-6A-L6-IBS",
+        "Category": "Mobile Poles",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "RelianceJio",
+        "MainLocation": "Block-22-GH-6",
+        "SubLocation": "Block-22-GH-6A-L7-IBS",
+        "Category": "Mobile Poles",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "RelianceJio",
+        "MainLocation": "Block-22-GH-6",
+        "SubLocation": "Block-22-GH-6A-L7-Lift-IBS",
+        "Category": "Mobile Poles",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "RelianceJio",
+        "MainLocation": "Block-22-GH-6",
+        "SubLocation": "Block-22-GH-6B-L1-R109-IBS",
+        "Category": "Mobile Poles",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "RelianceJio",
+        "MainLocation": "Block-22-GH-6",
+        "SubLocation": "Block-22-GH-6B-L2-IBS",
+        "Category": "Mobile Poles",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "RelianceJio",
+        "MainLocation": "Block-22-GH-6",
+        "SubLocation": "Block-22-GH-6B-L2-R244-IBS",
+        "Category": "Mobile Poles",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "RelianceJio",
+        "MainLocation": "Block-22-GH-6",
+        "SubLocation": "Block-22-GH-6B-L3-R344-IBS",
+        "Category": "Mobile Poles",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "RelianceJio",
+        "MainLocation": "Block-22-GH-6",
+        "SubLocation": "Block-22-GH-6B-L4-IBS",
+        "Category": "Mobile Poles",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "RelianceJio",
+        "MainLocation": "Block-22-GH-6",
+        "SubLocation": "Block-22-GH-6B-L4-R444-IBS",
+        "Category": "Mobile Poles",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "RelianceJio",
+        "MainLocation": "Block-23-GH-5",
+        "SubLocation": "Block-23-GH-5A-L1-stairs-IBS",
+        "Category": "Mobile Poles",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "RelianceJio",
+        "MainLocation": "Block-23-GH-5",
+        "SubLocation": "Block-23-GH-5B-L4-R418-IBS",
+        "Category": "Mobile Poles",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "RelianceJio",
+        "MainLocation": "Block-23-GH-5",
+        "SubLocation": "Block-23-GH-5B-L5-R518-IBS",
+        "Category": "Mobile Poles",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "RelianceJio",
+        "MainLocation": "Block-23-GH-5",
+        "SubLocation": "Block-23-GH-5B-L6-R618-IBS",
+        "Category": "Mobile Poles",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "RelianceJio",
+        "MainLocation": "Block-51-BH-4",
+        "SubLocation": "Block-51-BH-4B-R509-IBS",
+        "Category": "Mobile Poles",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "RelianceJio",
+        "MainLocation": "Block-51-BH-4",
+        "SubLocation": "Block-51-BH-4C-IBS",
+        "Category": "Mobile Poles",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "RelianceJio",
+        "MainLocation": "Block-51-BH-4",
+        "SubLocation": "Block-51-BH-4C-R311-IBS",
+        "Category": "Mobile Poles",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "RelianceJio",
+        "MainLocation": "Block-51-BH-4",
+        "SubLocation": "Block-51-BH-4C-R411-IBS",
+        "Category": "Mobile Poles",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "RelianceJio",
+        "MainLocation": "Block-51-BH-4",
+        "SubLocation": "Block-51-BH-4C-R611-IBS",
+        "Category": "Mobile Poles",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "RelianceJio",
+        "MainLocation": "Block-51-BH-4",
+        "SubLocation": "Block-51-BH-4C-R811-IBS",
+        "Category": "Mobile Poles",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "RelianceJio",
+        "MainLocation": "Block-51-BH-4",
+        "SubLocation": "Block-51-BH-4D-L2-IBS",
+        "Category": "Mobile Poles",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Reliance Jio",
+        "MainLocation": "Block-18",
+        "SubLocation": "Block-18-Tower-5 ",
+        "Category": "Mobile Poles",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Indus Towers Limited",
+        "MainLocation": "Block-40",
+        "SubLocation": "Block-40-Tower",
+        "Category": "Mobile Poles",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Indus Towers Limited",
+        "MainLocation": "Block-50-BH-7",
+        "SubLocation": "Block-50-BH-7-Tower",
+        "Category": "Mobile Poles",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Indus Towers Limited",
+        "MainLocation": "Block-54-BH-6",
+        "SubLocation": "Block-54-BH-6-Tower",
+        "Category": "Mobile Poles",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Indus Towers Limited",
+        "MainLocation": "Block-56",
+        "SubLocation": "Block-56-Tower",
+        "Category": "Mobile Poles",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Indus Towers Ltd",
+        "MainLocation": "Block-15",
+        "SubLocation": "Block-15 -Terrace",
+        "Category": "Mobile Poles",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Indus Towers Ltd",
+        "MainLocation": "Block-29",
+        "SubLocation": "Block 29-L6",
+        "Category": "Mobile Poles",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Indus Towers Ltd",
+        "MainLocation": "Block-8",
+        "SubLocation": "Block-8-Terrace-Tower",
+        "Category": "Mobile Poles",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Reliance Jio",
+        "MainLocation": "Block-2",
+        "SubLocation": "Block-2-Tower 1-E",
+        "Category": "Mobile Poles",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Reliance Jio",
+        "MainLocation": "Block-2",
+        "SubLocation": "Block-2-Tower-2",
+        "Category": "Mobile Poles",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Reliance Jio",
+        "MainLocation": "Block-20",
+        "SubLocation": "Block-20-Tower 1",
+        "Category": "Mobile Poles",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Reliance Jio",
+        "MainLocation": "Block-28",
+        "SubLocation": "Block-28-Tower 1",
+        "Category": "Mobile Poles",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Reliance Jio",
+        "MainLocation": "Block-32",
+        "SubLocation": "Block-32-Terrace-E",
+        "Category": "Mobile Poles",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Reliance Jio",
+        "MainLocation": "Block-32",
+        "SubLocation": "Block-32-Tower",
+        "Category": "Mobile Poles",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Reliance Jio",
+        "MainLocation": "Block-40",
+        "SubLocation": "Block-40-Tower 2",
+        "Category": "Mobile Poles",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Reliance Jio",
+        "MainLocation": "Block-45-BH-1",
+        "SubLocation": "Block-45-BH-1-Tower-1",
+        "Category": "Mobile Poles",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Reliance Jio",
+        "MainLocation": "Block-45-BH-1",
+        "SubLocation": "Block-45-BH-1-Tower-E",
+        "Category": "Mobile Poles",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Reliance Jio",
+        "MainLocation": "Main Gate",
+        "SubLocation": " Main Gate-Tower.",
+        "Category": "Mobile Poles",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Phone World",
+        "MainLocation": "Block-15",
+        "SubLocation": "Block-15- Shop No 214",
+        "Category": "Mobile Repair, Services and Accessories",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "AS Fone House",
+        "MainLocation": "Block-15",
+        "SubLocation": "Block-15- Shop No 216",
+        "Category": "Mobile Repair, Services and Accessories",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Reliance Jio",
+        "MainLocation": "Block-2-Market",
+        "SubLocation": "Block-2-Market-Tower",
+        "Category": "Mobile Towers",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Reliance Jio",
+        "MainLocation": "Block-40",
+        "SubLocation": "Block-40-Tower 1",
+        "Category": "Mobile Towers",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Reliance Jio",
+        "MainLocation": "Main Gate",
+        "SubLocation": "Main Gate-GBM",
+        "Category": "Mobile Towers",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Airtel",
+        "MainLocation": "Block-39",
+        "SubLocation": "Block-39-Tower Outside",
+        "Category": "Mobile Towers",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Airtel",
+        "MainLocation": "Block-48-BH-2",
+        "SubLocation": "Block-48-BH-2-Tower Outside",
+        "Category": "Mobile Towers",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Reliance Jio",
+        "MainLocation": "Block-2",
+        "SubLocation": "Block-2-Tower",
+        "Category": "Mobile Towers",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Indus Towers Ltd",
+        "MainLocation": "Block-23-GH-5",
+        "SubLocation": "Block-23-GH-5-L6",
+        "Category": "Mobile Towers",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Reliance Jio",
+        "MainLocation": "Block-41",
+        "SubLocation": "Block-46-Shed-Tower 1",
+        "Category": "Mobile Towers",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Reliance Jio",
+        "MainLocation": "Block-48-BH-2",
+        "SubLocation": "Block-48-BH-2-Round about-Tower-1",
+        "Category": "Mobile Towers",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Reliance Jio",
+        "MainLocation": "Main Gate",
+        "SubLocation": "Main Gate-GBM-E",
+        "Category": "Mobile Towers",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "M/s Signotox Towers Private Limited",
+        "MainLocation": "Block-56",
+        "SubLocation": "Block-56-Tower 5-1",
+        "Category": "Mobile Towers",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Elevar Digitel Infrastructure Private Limited",
+        "MainLocation": "Block-13",
+        "SubLocation": "Block-13-Tower 2.",
+        "Category": "Mobile Towers",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Elevar Digitel Infrastructure Private Limited",
+        "MainLocation": "Block-18",
+        "SubLocation": "Block-18-Tower 6.",
+        "Category": "Mobile Towers",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Elevar Digitel Infrastructure Private Limited",
+        "MainLocation": "Block-22-GH-6",
+        "SubLocation": "Block-22-GH-6-L6-Tower.",
+        "Category": "Mobile Towers",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Elevar Digitel Infrastructure Private Limited",
+        "MainLocation": "Block-49-BH-3",
+        "SubLocation": "Block-49-BH-3-Tower.",
+        "Category": "Mobile Towers",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Elevar Digitel Infrastructure Private Limited",
+        "MainLocation": "Block-57",
+        "SubLocation": "Block-57-Tower 3.",
+        "Category": "Mobile Towers",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Mobile Junction",
+        "MainLocation": "Block-2-Market",
+        "SubLocation": "Block-2-Market-K8",
+        "Category": "Mobile/Computer Sales, Repair, Service & Accessories",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Phone Zone",
+        "MainLocation": "Block-15",
+        "SubLocation": "Block-15- Shop No 211",
+        "Category": "Mobile/Computer Sales, Repair, Service & Accessories",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Kamal Juice Shop",
+        "MainLocation": "Block-48-Market",
+        "SubLocation": "Block-48-Market-K7",
+        "Category": "News Paper Vendor",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "News Paper and Magazines ",
+        "MainLocation": "Block-20",
+        "SubLocation": "Block-20-Newspaper",
+        "Category": "News Paper Vendor",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Boys Saloon",
+        "MainLocation": "Block-45-BH-1",
+        "SubLocation": "Block-45-BH-1-L1-Saloon",
+        "Category": "Parlour/Saloon",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Razors n Scissors by Orange",
+        "MainLocation": "Block-11-GH-3",
+        "SubLocation": "Block-11-GH-3-L2-Saloon",
+        "Category": "Parlour/Saloon",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Razors n Scissors by Orange",
+        "MainLocation": "Block-52",
+        "SubLocation": "Block-52-Saloon",
+        "Category": "Parlour/Saloon",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Sai Copier",
+        "MainLocation": "Block-27",
+        "SubLocation": "Block-27-L1",
+        "Category": "Photocopiers",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Sai Copier",
+        "MainLocation": "Block-33",
+        "SubLocation": "Block-33-L1-1",
+        "Category": "Photocopiers",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Sai Copier",
+        "MainLocation": "Block-54-BH-6",
+        "SubLocation": "Block-54-BH-6-Photocopy",
+        "Category": "Photocopiers",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Deep Photostat",
+        "MainLocation": "Block-45-Market",
+        "SubLocation": "Block-45-BH-1-Photocopy\r\n",
+        "Category": "Photocopiers",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Sonia Photocopier",
+        "MainLocation": "Block-14",
+        "SubLocation": "Block-14-L2-Photocopy1",
+        "Category": "Photocopiers",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Sonia Photocopier",
+        "MainLocation": "Block-14",
+        "SubLocation": "Block-14-L2-Photocopy2",
+        "Category": "Photocopiers",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Sonia Photocopier",
+        "MainLocation": "Block-28",
+        "SubLocation": "Block-28-L1-1",
+        "Category": "Photocopiers",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Sonia Photocopier",
+        "MainLocation": "Block-28",
+        "SubLocation": "Block-28-L1-2",
+        "Category": "Photocopiers",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Sonia Photocopier",
+        "MainLocation": "Block-34",
+        "SubLocation": "Block-34-Photocopy",
+        "Category": "Photocopiers",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "SNarayan Services",
+        "MainLocation": "Block-56",
+        "SubLocation": "Block-56-L2-Photocopy",
+        "Category": "Photocopiers",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "SNarayan Services",
+        "MainLocation": "Block-56-Market",
+        "SubLocation": "Block-56-Photocopy",
+        "Category": "Photocopiers",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Behal Traders",
+        "MainLocation": "Block-20",
+        "SubLocation": "Block-20-Photocopy",
+        "Category": "Photocopiers",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Behal Traders",
+        "MainLocation": "Block-55",
+        "SubLocation": "Block-55-TuckShop",
+        "Category": "Photocopiers",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Toora Stationer",
+        "MainLocation": "Block-18",
+        "SubLocation": "Block-18-Photocopy",
+        "Category": "Photocopiers",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Osho Computers",
+        "MainLocation": "Block-49-BH-3",
+        "SubLocation": "Block-49-BH-3-Photocopy",
+        "Category": "Photocopiers",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Osho Computers",
+        "MainLocation": "Block-51-BH-4",
+        "SubLocation": "Block-51-BH-4-Photocopy",
+        "Category": "Photocopiers",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Liv n Hair and Beauty Saloon",
+        "MainLocation": "Block-15",
+        "SubLocation": "Block-15- Shop No 301 & 302",
+        "Category": "Saloon/ Beauty Parlour",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Call Saloons",
+        "MainLocation": "Block-15",
+        "SubLocation": "Block-15- Shop No 414 & 415",
+        "Category": "Saloon/ Beauty Parlour",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Kaya N Kurlz",
+        "MainLocation": "Block-23-GH-5",
+        "SubLocation": "Block-23-GH-5-L1-Saloon",
+        "Category": "Saloon/ Beauty Parlour",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Glam Studios",
+        "MainLocation": "Block-15",
+        "SubLocation": "Block-15- Shop No 323",
+        "Category": "Saloon/ Beauty Parlour",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Anil Stationers",
+        "MainLocation": "Block-28",
+        "SubLocation": "Block-28-L1-TuckShop",
+        "Category": "Stationery",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Anil Stationers",
+        "MainLocation": "Block-33",
+        "SubLocation": "Block-33-L1",
+        "Category": "Stationery",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "BL Aggarwal &amp;amp; Sons",
+        "MainLocation": "Block-56",
+        "SubLocation": "Block-56-L1-Tuck Shop",
+        "Category": "Stationery",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "BL Aggarwal &amp;amp;amp;amp; Sons",
+        "MainLocation": "Block-26",
+        "SubLocation": "Block 26-L2-1",
+        "Category": "Stationery",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Ridham Stationery",
+        "MainLocation": "Block-1",
+        "SubLocation": "Block-1-Tuck Shop",
+        "Category": "Stationery",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Ridham Stationery",
+        "MainLocation": "Block-8",
+        "SubLocation": "Block-8-L5",
+        "Category": "Stationery",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Stationery Shop",
+        "MainLocation": "Block-34-Market",
+        "SubLocation": "Block-34-Market-K5",
+        "Category": "Stationery",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Bharat Graphics",
+        "MainLocation": "Block-8",
+        "SubLocation": "Block-8A-L1",
+        "Category": "Stationery",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "AA Traders",
+        "MainLocation": "Block-27",
+        "SubLocation": "Block-27-L1-1",
+        "Category": "Stationery",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "AA Traders",
+        "MainLocation": "Block-38",
+        "SubLocation": "Block-38-Tuckshop",
+        "Category": "Stationery",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Jain Super Store",
+        "MainLocation": "Block-3",
+        "SubLocation": "Block-3-L2-Store",
+        "Category": "Stationery",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Jai Sai Digital Prints",
+        "MainLocation": "Block-8",
+        "SubLocation": "Block-8-TuckShop",
+        "Category": "Stationery",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Behal Traders",
+        "MainLocation": "Block-57",
+        "SubLocation": "Block-57-L2-Tuck Shop",
+        "Category": "Stationery",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Osho Computers",
+        "MainLocation": "Block-56",
+        "SubLocation": "Block-56-L1-Tuck Shop-2",
+        "Category": "Stationery",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Shri Shyam Stationary Mart",
+        "MainLocation": "Block-34",
+        "SubLocation": "Block-34-TuckShop",
+        "Category": "Stationery",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Aggarwal Stationery",
+        "MainLocation": "Block-36",
+        "SubLocation": "Block-36-Tuckshop",
+        "Category": "Stationery",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Aggawal Stationery ",
+        "MainLocation": "Block-14",
+        "SubLocation": "Block-14-Tuck Shop-1",
+        "Category": "Stationery",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Aggawal Stationery ",
+        "MainLocation": "Block-29",
+        "SubLocation": "Block 29-L3-R301-1",
+        "Category": "Stationery",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Aggawal Stationery ",
+        "MainLocation": "Block-30",
+        "SubLocation": "Block-30-L1-2",
+        "Category": "Stationery",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Aggawal Stationery ",
+        "MainLocation": "Block-32",
+        "SubLocation": "Block-32-L1-1.1",
+        "Category": "Stationery",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Aggawal Stationery ",
+        "MainLocation": "Block-53-BH-5",
+        "SubLocation": "Block-53-BH-5-Photocopy-1",
+        "Category": "Stationery",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Talk of The Town",
+        "MainLocation": "Block-34",
+        "SubLocation": "Block-34-L6-Terrace Cafe",
+        "Category": "Terrace Cafe",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Govinda's Cafe",
+        "MainLocation": "Block-26",
+        "SubLocation": "Block 26-L5",
+        "Category": "Terrace Cafe",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Govinda's Cafe",
+        "MainLocation": "Block-32",
+        "SubLocation": "Block-32-L6-Cafe",
+        "Category": "Terrace Cafe",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Vishal Gupta Dhabha and Canteen",
+        "MainLocation": "Block-27",
+        "SubLocation": "Block-27-L5-Cafe",
+        "Category": "Terrace Cafe",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Freziller",
+        "MainLocation": "Block-25",
+        "SubLocation": "Block-25-L5-Cafe",
+        "Category": "Terrace Cafe",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Siya Refreshment",
+        "MainLocation": "Block-14",
+        "SubLocation": "Block-14-Terrace Cafe",
+        "Category": "Terrace Cafe",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "DSA Kites",
+        "MainLocation": "Block-15",
+        "SubLocation": "Block-15- Shop No 402-1",
+        "Category": "Tour & Travels",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Chai Bar",
+        "MainLocation": "Block-1",
+        "SubLocation": "Block-1-L2-V/M",
+        "Category": "Vending machine",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Chai Bar",
+        "MainLocation": "Block-14",
+        "SubLocation": "Block-14-V/M-Outside",
+        "Category": "Vending machine",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Chai Bar",
+        "MainLocation": "Block-18",
+        "SubLocation": "Block-18-L2-V/M",
+        "Category": "Vending machine",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Chai Bar",
+        "MainLocation": "Block-26",
+        "SubLocation": "Block 26-L2-R201",
+        "Category": "Vending machine",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Chai Bar",
+        "MainLocation": "Block-28",
+        "SubLocation": "Block-28-L2",
+        "Category": "Vending machine",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Chai Bar",
+        "MainLocation": "Block-33",
+        "SubLocation": "Block-33-L2",
+        "Category": "Vending machine",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Chai Bar",
+        "MainLocation": "Block-36",
+        "SubLocation": "Block-36-L2",
+        "Category": "Vending machine",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Chai Bar",
+        "MainLocation": "Block-38",
+        "SubLocation": "Block-38-V/M",
+        "Category": "Vending machine",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Chai Bar",
+        "MainLocation": "Block-55",
+        "SubLocation": "Block-55-V/M1",
+        "Category": "Vending machine",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Chai Bar",
+        "MainLocation": "Block-56",
+        "SubLocation": "Block-56-V/M1",
+        "Category": "Vending machine",
+        "ItemsOrFacilities": null
+    },
+    {
+        "Name": "Chai Bar",
+        "MainLocation": "Block-8",
+        "SubLocation": "Block-8-L2-V/M1",
+        "Category": "Vending machine",
+        "ItemsOrFacilities": null
+    }
+]

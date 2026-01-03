@@ -1,0 +1,76 @@
+{
+    "data": [
+        {
+            "Batch": 2022,
+            "FeeSession": "2526-1",
+            "From Date": "01 Apr 2025",
+            "To Date": "31 May 2025",
+            "Late Fee Charges": 0,
+            "From Balance": 0,
+            "Upto Balance": "UpTo Any Amount"
+        },
+        {
+            "Batch": 2022,
+            "FeeSession": "2526-1",
+            "From Date": "01 Jun 2025",
+            "To Date": "30 Jun 2025",
+            "Late Fee Charges": 500,
+            "From Balance": 10001,
+            "Upto Balance": "UpTo Any Amount"
+        },
+        {
+            "Batch": 2022,
+            "FeeSession": "2526-2",
+            "From Date": "01 Jun 2025",
+            "To Date": "30 Jun 2025",
+            "Late Fee Charges": 500,
+            "From Balance": 10001,
+            "Upto Balance": "UpTo Any Amount"
+        },
+        {
+            "Batch": 2022,
+            "FeeSession": "2526-2",
+            "From Date": "01 Jun 2025",
+            "To Date": "30 Jun 2025",
+            "Late Fee Charges": 500,
+            "From Balance": 10001,
+            "Upto Balance": "UpTo Any Amount"
+        },
+        {
+            "Batch": 2022,
+            "FeeSession": "2526-2",
+            "From Date": "01 Jun 2025",
+            "To Date": "30 Jun 2025",
+            "Late Fee Charges": 500,
+            "From Balance": 10001,
+            "Upto Balance": "UpTo Any Amount"
+        },
+        {
+            "Batch": 2022,
+            "FeeSession": "2526-1",
+            "From Date": "01 Jul 2025",
+            "To Date": "31 Jul 2025",
+            "Late Fee Charges": 1000,
+            "From Balance": 10001,
+            "Upto Balance": "UpTo Any Amount"
+        },
+        {
+            "Batch": 2022,
+            "FeeSession": "2526-1",
+            "From Date": "01 Aug 2025",
+            "To Date": "31 Aug 2025",
+            "Late Fee Charges": 2000,
+            "From Balance": 10001,
+            "Upto Balance": "UpTo Any Amount"
+        },
+        {
+            "Batch": 2022,
+            "FeeSession": "2526-1",
+            "From Date": "01 Sep 2025",
+            "To Date": "31 Dec 2025",
+            "Late Fee Charges": 5000,
+            "From Balance": 10001,
+            "Upto Balance": "UpTo Any Amount"
+        }
+    ]
+}
