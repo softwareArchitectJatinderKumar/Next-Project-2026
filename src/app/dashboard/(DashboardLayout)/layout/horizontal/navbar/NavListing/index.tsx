@@ -202,15 +202,37 @@ export default function ExpandableCardMenu() {
   // SUB MENU CLICK
   // ----------------------------------------------------------
   const handleSubmenuClick = (submenu: MenuType) => {
+  if (submenu.children) {
+    setSlideDirection("left");
+    setMenuStack((prev) => [...prev, submenu]);
+    setSearch(""); 
+  } 
+  // Optimized check: Use a unique ID or lowercase title comparison
+  else if (submenu.title.toLowerCase() === "semester exchange registration") {
+    setOpenCard(false); 
+    // IMPORTANT: Ensure your folder names match this case exactly
+    router.push("/dashboard/semesterExchange/RegisterPage"); 
+  } 
+  else if (submenu.href) {
+    // Standard internal routing vs external links
+    if (submenu.href.startsWith('/')) {
+        router.push(submenu.href);
+        setOpenCard(false);
+    } else {
+        window.open(submenu.href, submenu.target || "_self");
+    }
+  }
+};
+  const handleSubmenuClicks = (submenu: MenuType) => {
     if (submenu.children) {
       setSlideDirection("left");
       setMenuStack((prev) => [...prev, submenu]);
       setSearch(""); 
     } 
     // ADD THIS LOGIC HERE
-    else if (submenu.title === "Semester Exchange") {
+    else if (submenu.title === "Semester Exchange Registration") {
       setOpenCard(false); // Close the menu card
-      router.push("/semesterExchange"); // Navigate to your internal page
+      router.push("/dashboard/SemesterExchange/RegisterPage"); // Navigate to your internal page
     } 
     // Default behavior for other links
     else if (submenu.href) {
@@ -452,21 +474,6 @@ export default function ExpandableCardMenu() {
         }}
       >
         <Tooltip title="Old Ums"><Link href="https://ums.lpu.in/lpuums/StudentDashboard.aspx" style={{ textDecoration: 'none', color: 'inherit' }}><Box sx={{ display: "flex", gap: 1 }}><AutoModeIcon /><Typography variant="body2" marginTop={1} >Old Ums</Typography></Box></Link></Tooltip>
-      </Box>
-      <Box
-        sx={{
-          width: '50%',
-          display: 'flex',
-          justifyContent: 'flex-end',
-          alignItems: 'flex-start',
-          p: 0,
-          mt: 3,
-          mr: 25,
-          position: 'absolute',
-          right: 5,
-        }}
-      >
-        <Tooltip title="Semester Exchange "><Link href="#" style={{ textDecoration: 'none', color: 'inherit' }}><Box sx={{ display: "flex", gap: 1 }}><AutoModeIcon /><Typography variant="body2" marginTop={1} >SemesterExchange</Typography></Box></Link></Tooltip>
       </Box>
     </Box>
   );
